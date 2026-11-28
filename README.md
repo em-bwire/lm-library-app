@@ -1,6 +1,14 @@
 
 # 📚 Laravel Library Management System
 
+
+
+## Project metadata
+
+**About:** A library-management system for members, books, reservations, and overdue fees.  
+**Tech stack:** PHP, Laravel 12, SQLite, Blade  
+**Version:** Not declared in a project manifest; no Git tag was found.
+
 A simple but functional Library Management System built using **Laravel 12** and **SQLite**. This system supports:
 
 - User enrollment
